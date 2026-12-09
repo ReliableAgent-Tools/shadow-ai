@@ -68,6 +68,6 @@ A curated list of open-source tools for discovering shadow AI agents: agents, MC
 
 ## Contributions
 
-Contributions are welcome. Suggest open-source tools that help discover, inventory, or assess shadow AI agents. Include a short description and the section it belongs in.
+Contributions are welcome. Suggest open-source tools that help discover, inventory, or assess shadow AI agents. Include a short description and the section it belongs in. To change the capability comparison, edit the table in your pull request; maintainers will update the chart image to match.
 
 > Tool capabilities and project status can change. Check each project's documentation and license before adopting it.
