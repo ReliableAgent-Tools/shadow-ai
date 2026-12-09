@@ -11,7 +11,7 @@ A curated list of open-source tools for discovering shadow AI agents: agents, MC
 
 ![Comparison of 12 open-source shadow AI discovery tools across ten capabilities: endpoint agents and MCP configs, source code, cloud, identity and credentials, fleet-wide view, MCP and skill risk, runtime processes, agent catalog with owners, risk score, and network traffic](assets/shadow-ai-tools-comparison.png)
 
-✓ supported · ◐ partial · – not covered. Comparison maintained by Trustabl, as of December 2026.
+✓ supported · ◐ partial · – not covered. As of December 2026. Maintained by [reliableagents.org](https://reliableagents.org); open a pull request to suggest a change.
 
 <details>
 <summary>Comparison as a table</summary>
