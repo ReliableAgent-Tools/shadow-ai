@@ -52,6 +52,7 @@ A curated list of open-source tools for discovering shadow AI agents: agents, MC
 
 - [Cisco DefenseClaw](https://github.com/cisco-ai-defense/defenseclaw) — Governance layer for AI coding agents that scans skills, MCP servers, and plugins before they run, enforces policy, and records audit evidence.
 - [Cisco MCP Scanner](https://github.com/cisco-ai-defense/mcp-scanner) — Scans MCP server tools, prompts, and resources for threats using YARA rules, LLM analysis, and the Cisco AI Defense API.
+- [ToolShield Audit](https://app.toolshield-audit.workers.dev/) — Security and quality audit for MCP servers, agent skills, and AI-agent command rules.
 
 ## From discovery to control
 
