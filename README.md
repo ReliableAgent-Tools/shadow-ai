@@ -47,6 +47,7 @@ A curated list of open-source tools for discovering shadow AI agents: agents, MC
 ## Gateways
 
 - [Bifrost](https://github.com/maximhq/bifrost) — Open-core AI gateway that routes LLM, MCP, and agent traffic through one API, giving a central record of which models and tools are in use.
+- [NeoMundi Squid discovery connector](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/squid) — Classifies destination domains from Squid access logs against a versioned list of AI services and a local access policy.
 
 ## MCP vetting
 
